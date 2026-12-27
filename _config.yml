@@ -15,6 +15,7 @@ kramdown:
     disable: true
 exclude:
   - README.md
+  - CLAUDE.md
 
 logo: /assets/og-image.png
 image: /assets/og-image.png
